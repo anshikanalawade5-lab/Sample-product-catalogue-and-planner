@@ -161,22 +161,21 @@
           </ul>
         </div>
 
-        <form id="contactForm" class="card contact-form">
-          <div class="demo-banner">
-            <strong>Demonstration Only:</strong> This contact form is currently a front-end demo. Messages are not saved or sent until database/backend connectivity is added.
-          </div>
+        <form id="contactForm" class="card contact-form" method="post"
+      action="YOUR_WEB_APP_EXEC_URL">
+  <p>Your details will be stored privately and used only to reply to you.
+     Please don't send sensitive information.</p>
 
-          <label for="name">Your Name</label>
-          <input type="text" id="name" name="name" placeholder="Enter your name" required />
+  <label for="name">Your Name</label>
+  <input type="text" id="name" name="name" required maxlength="100" />
 
-          <label for="email">Your Email</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email" required />
+  <label for="email">Your Email</label>
+  <input type="email" id="email" name="email" required maxlength="254" />
 
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Write a message..." required></textarea>
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="4" required maxlength="2000"></textarea>
 
-          <button type="submit" class="btn btn-primary">Send Demo Message</button>
-          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+  <button type="submit" class="btn btn-primary">Send Message</button>
         </form>
       </div>
     </div>
