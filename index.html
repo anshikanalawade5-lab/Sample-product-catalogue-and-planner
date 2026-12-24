@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catalog+ | Product Catalogue</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            Catalog<span>+</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#catalogue">Products</a>
+            <a href="#campaigns">Campaign Planner</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <p class="eyebrow">SMART PRODUCT MANAGEMENT</p>
+
+        <h1>
+            Your Products.<br>
+            Your Catalogue.<br>
+            <span>Your Creativity.</span>
+        </h1>
+
+        <p class="hero-copy">
+            Organize your products, create attractive descriptions
+            and plan marketing campaigns in one simple workspace.
+        </p>
+
+        <a href="#catalogue" class="primary-button">
+            Explore Products →
+        </a>
+
+    </section>
+
+
+    <!-- PRODUCT CATALOGUE -->
+    <section class="section" id="catalogue">
+
+        <div class="section-heading">
+
+            < >
+                <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+                <h2>Product Catalogue</h2>
+            </div>
+
+            <span id="product-count">3 products</span>
+
+        </div>
+
+        
+<!-- PRODUCT CONTROLS -->
+
+<div class="catalogue-controls">
+
+    <input
+        type="text"
+        id="search-input"
+        placeholder="Search products..."
+    >
+
+    <select id="category-filter">
+        <option value="all">All Categories</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Home">Home</option>
+    </select>
+
+</div>
+
+
+<!-- ADD PRODUCT FORM -->
+
+<div class="add-product-box">
+
+    <h3>Add a New Product</h3>
+
+    <form id="product-form">
+
+        <input
+            type="text"
+            id="product-name"
+            placeholder="Product name"
+            required
+        >
+
+        <input
+            type="text"
+            id="product-description"
+            placeholder="Product description"
+            required
+        >
+
+        <input
+            type="number"
+            id="product-price"
+            placeholder="Product price (₹)"
+            min="1"
+            required
+        >
+
+        <select id="product-category" required>
+            <option value="">Select Category</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Home">Home</option>
+        </select>
+
+        <button type="submit" class="primary-button">
+            + Add Product
+        </button>
+
+    </form>
+
+</div>
+
+
+<!-- PRODUCT GRID -->
+
+<div class="product-grid" id="product-grid">
+</div>
+
+
+    </section>
+
+
+    
+<!-- AI DESCRIPTION GENERATOR -->
+<section class="tool-section" id="description-generator">
+
+    <p class="eyebrow">CREATE BETTER PRODUCT CONTENT</p>
+    <h2>Smart Product Description Generator</h2>
+
+    <p class="tool-intro">
+        Generate attractive product descriptions in seconds.
+    </p>
+
+    <div class="tool-card">
+
+        <label for="ai-product-name">Product Name</label>
+        <input
+            type="text"
+            id="ai-product-name"
+            placeholder="Example: Wireless Headphones"
+        >
+
+        <label for="ai-product-features">Product Features</label>
+        <textarea
+            id="ai-product-features"
+            placeholder="Example: Wireless, lightweight, comfortable..."
+            rows="4"
+        ></textarea>
+
+        <button type="button" class="primary-button"
+            id="generate-description">
+            Generate Description
+        </button>
+
+        <div class="generated-result">
+            <h3>Generated Description</h3>
+            <p id="description-output">
+                Your product description will appear here.
+            </p>
+            <button type="button" class="secondary-button"
+                id="copy-description">
+                Copy Description
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MARKETING CAMPAIGN PLANNER -->
+<section class="campaign-section" id="campaigns">
+
+    <p class="eyebrow">PLAN. CREATE. GROW.</p>
+    <h2>Marketing Campaign Planner</h2>
+
+    <p class="tool-intro">
+        Create a marketing campaign plan for your products.
+    </p>
+
+    <div class="tool-card">
+
+        <label for="campaign-product">
+            Product Name
+        </label>
+
+        <input
+            type="text"
+            id="campaign-product"
+            placeholder="Enter your product name"
+        >
+
+        <label for="campaign-audience">
+            Target Audience
+        </label>
+
+        <select id="campaign-audience">
+            <option value="">Choose your audience</option>
+            <option value="Students">Students</option>
+            <option value="Working Professionals">
+                Working Professionals
+            </option>
+            <option value="Young Adults">Young Adults</option>
+            <option value="General Customers">
+                General Customers
+            </option>
+        </select>
+
+        <label for="campaign-goal">
+            Campaign Goal
+        </label>
+
+        <select id="campaign-goal">
+            <option value="">Choose campaign goal</option>
+            <option value="Brand Awareness">Brand Awareness</option>
+            <option value="Increase Sales">Increase Sales</option>
+            <option value="Product Launch">Product Launch</option>
+            <option value="Customer Engagement">
+                Customer Engagement
+            </option>
+        </select>
+
+        <button type="button" class="primary-button"
+            id="generate-campaign">
+            Generate Campaign Plan
+        </button>
+
+        <div class="generated-result">
+            <h3>Your Campaign Plan</h3>
+            <div id="campaign-output">
+                Your campaign plan will appear here.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Catalog<span>+</span></h3>
+
+        <p>Sample Product Catalogue and Campaign Planner</p>
+
+        <p>© 2026 Catalog+. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+</html>
